@@ -46,7 +46,11 @@ export default function TrimSilenceTool() {
 
   const processedBlob = useMemo(() => {
     if (!processedAudio || !uploadedFile) return null;
-    return new Blob([processedAudio.buffer], { type: uploadedFile.file.type || 'audio/mpeg' });
+    const arrayBuffer =
+      processedAudio.buffer instanceof ArrayBuffer
+        ? processedAudio.buffer
+        : processedAudio.slice().buffer;
+    return new Blob([arrayBuffer], { type: uploadedFile.file.type || 'audio/mpeg' });
   }, [processedAudio, uploadedFile]);
 
   const handleFileSelected = (file: UploadedFile) => {
