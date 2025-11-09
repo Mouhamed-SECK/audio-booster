@@ -75,7 +75,7 @@ export default function AmplifyAudioTool() {
 
   const processedBlob = useMemo(() => {
     if (!processedAudio || !uploadedFile) return null;
-    return new Blob([processedAudio], { type: uploadedFile.file.type || 'audio/mpeg' });
+    return new Blob([processedAudio.buffer], { type: uploadedFile.file.type || 'audio/mpeg' });
   }, [processedAudio, uploadedFile]);
 
   return (
