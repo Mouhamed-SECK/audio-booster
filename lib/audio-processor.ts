@@ -12,9 +12,9 @@ import type {
 
 type JobKind = 'load' | 'process';
 
-interface JobHandler<T = unknown> {
+interface JobHandler {
   kind: JobKind;
-  resolve: (value: T) => void;
+  resolve: (value: unknown) => void;
   reject: (reason?: unknown) => void;
   onProgress?: (progress: number) => void;
 }
@@ -96,7 +96,12 @@ function enqueueJob<T>(kind: JobKind, message: Omit<WorkerMessage, 'jobId'>, onP
   };
 
   const promise = new Promise<T>((resolve, reject) => {
-    jobs.set(jobId, { kind, resolve, reject, onProgress });
+    jobs.set(jobId, {
+      kind,
+      resolve: (value) => resolve(value as T),
+      reject,
+      onProgress,
+    });
   });
 
   workerInstance.postMessage(payload);
