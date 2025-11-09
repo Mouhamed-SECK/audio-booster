@@ -244,7 +244,7 @@ export default function TrimSilenceTool() {
 
           {/* Download */}
           <ResultDownload
-            audioData={processedAudio}
+            audioData={processedAudio!}
             originalFileName={uploadedFile.name}
             onReset={handleReset}
           />

@@ -226,7 +226,7 @@ export default function AudioCutterTool() {
             <AudioPlayer audioFile={processedBlob} title={copy.processedTitle} />
             <WaveformTimeline file={processedBlob} label={copy.processedWave} />
             <ResultDownload
-              audioData={processedAudio}
+              audioData={processedAudio!}
               originalFileName={uploadedFile.file.name}
               suggestedName="audio-coupe"
             />

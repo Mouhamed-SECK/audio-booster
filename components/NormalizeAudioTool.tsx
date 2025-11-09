@@ -135,7 +135,7 @@ export default function NormalizeAudioTool() {
           <section>
             <h2 className="text-2xl font-semibold mb-4">{text.download}</h2>
             <ResultDownload
-              audioData={processedAudio}
+              audioData={processedAudio!}
               originalFileName={uploadedFile?.file.name || 'audio'}
               suggestedName="normalized-audio"
             />
