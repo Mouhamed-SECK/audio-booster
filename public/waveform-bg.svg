@@ -1,0 +1,10 @@
+<svg width="1440" height="400" viewBox="0 0 1440 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M0 250C120 220 240 220 360 250C480 280 600 280 720 250C840 220 960 220 1080 250C1200 280 1320 280 1440 250" stroke="url(#grad)" stroke-width="4" stroke-linecap="round" stroke-opacity="0.7"/>
+  <path d="M0 170C120 140 240 140 360 170C480 200 600 200 720 170C840 140 960 140 1080 170C1200 200 1320 200 1440 170" stroke="url(#grad)" stroke-width="2" stroke-linecap="round" stroke-opacity="0.4"/>
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3A7DFF"/>
+      <stop offset="1" stop-color="#8A3FFC"/>
+    </linearGradient>
+  </defs>
+</svg>
