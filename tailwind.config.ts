@@ -47,9 +47,9 @@ const config: Config = {
           '50%': { transform: 'translateY(-6px)' },
         },
         pulseWave: {
-          '0%': { opacity: 0.4 },
-          '50%': { opacity: 0.8 },
-          '100%': { opacity: 0.4 },
+          '0%': { opacity: '0.4' },
+          '50%': { opacity: '0.8' },
+          '100%': { opacity: '0.4' },
         },
         shimmer: {
           '0%': { backgroundPosition: '-200% 0' },
