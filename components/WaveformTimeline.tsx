@@ -35,7 +35,6 @@ export default function WaveformTimeline({
       barWidth: 2,
       barGap: 1,
       barRadius: 2,
-      responsive: true,
       normalize: true,
     });
 
